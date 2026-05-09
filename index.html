@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>SNAKE</h1>
+            <div class="score-board">Score: <span id="score">0</span></div>
+        </div>
+        
+        <div class="canvas-wrapper">
+            <!-- Internal resolution 400x400, visually scaled by CSS -->
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            
+            <div id="gameOverScreen" class="overlay hidden">
+                <h2>GAME OVER</h2>
+                <p>Final Score: <span id="finalScore">0</span></p>
+                <button id="restartBtn">Play Again</button>
+            </div>
+            
+            <div id="startScreen" class="overlay">
+                <h2>NEON SNAKE</h2>
+                <p>Eat pink neon to grow.</p>
+                <button id="startBtn">Start Game</button>
+            </div>
+        </div>
+        
+        <div class="controls-hint">
+            <p>Desktop: Arrow Keys</p>
+            <p>Mobile: Swipe Directions</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
